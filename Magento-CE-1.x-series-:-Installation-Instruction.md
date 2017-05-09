@@ -21,7 +21,12 @@ The steps below shows how to install the module manually.
 
     ![omise-magento-install-manual-04](https://cloud.githubusercontent.com/assets/2154669/23206320/c539ac9e-f91f-11e6-803d-7eb7a29bf8e2.png)
 
-5. Next, check the [First Time Setup](https://github.com/omise/omise-magento#first-time-setup) to continue setting up your Omise account to Magento store.
 
 ### Magento Connect Store
 Link: https://www.magentocommerce.com/magento-connect/omise-1.html
+
+---
+
+### Next
+
+[Setup Omise Magento plugin](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Plugin) to enable Omise payment gateway in your Magento store.
