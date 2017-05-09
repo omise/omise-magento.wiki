@@ -1,14 +1,25 @@
+### Magento CE 2.x series
+
 **User Guide**
 
-- [Installation instruction](https://github.com/omise/omise-magento/wiki/Installation-Instruction). 
-- [Setup Omise-Magento plugin](). 
-- [Charge with credit card](). 
-- [Manual capture](). 
-- [3-D Secure feature](). 
-- [Charge with Internet Banking](). 
-- [Store currency support](). 
-- [Card brand support](). 
+- [Installation instruction]()
+- [Setup Omise-Magento plugin]()
 
-**Developer Guide**
+---
+
+### Magento CE 1.x series
+
+**User Guide**
+
+- [Installation instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction)
+- [Setup Omise-Magento plugin](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Plugin)
+- [Charge with credit card]()
+- [Manual capture]()
+- [3-D Secure feature]()
+- [Charge with Internet Banking]()
+- [Store currency support]()
+- [Card brand support]()
+
+**Contribution Guide**
 
 - [Installation instruction]()
