@@ -1,9 +1,9 @@
 **User Guide**
 
-- [Installation Instruction](https://github.com/omise/omise-magento/wiki/Installation-Instruction). 
-- [Setup Omise-Magento Plugin](). 
+- [Installation instruction](https://github.com/omise/omise-magento/wiki/Installation-Instruction). 
+- [Setup Omise-Magento plugin](). 
 - [Charge with credit card](). 
-- [Manual Capture](). 
+- [Manual capture](). 
 - [3-D Secure feature](). 
 - [Charge with Internet Banking](). 
 - [Store currency support](). 
@@ -11,4 +11,4 @@
 
 **Developer Guide**
 
-- [Installation Instruction]()
+- [Installation instruction]()
