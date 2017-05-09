@@ -1,7 +1,7 @@
 There are 2 approaches in order to install Omise-Magento plugin into your Magento store.
 
 - [Manually](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-%3A-Installation-Instruction#manually)
-- Magento Connect Store
+- [Magento Connect Store](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction#magento-connect-store)
 
 ### Manually
 
