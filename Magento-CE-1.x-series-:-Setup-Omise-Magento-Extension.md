@@ -1,5 +1,4 @@
-In order to start accept payment with Omise payment gateway, you have to enable the extension from Magento's configuration page, at the payment method section. And setup your Omise public and secret keys to your store.
-
+Enable and setup Omise Magento extension to start accepting payment with Omise payment gateway.  
 This document will walk you through the steps in setting Omise-Magento and enable the module.
 
 - [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#enabling-omise-extension)
@@ -27,5 +26,14 @@ New order status   | Set a new order status whether Pending or Processing.
 In order to make a charge with Omise, you have to link the store to your Omise account by using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
 
 1. At the admin top bar menu. Click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
-2. In this page you can set your `Omise Keys`. Anyway if you want to test Omise service integration, you can enable *test mode* by clicking `Enable test mode`. Your Magento will then process orders with your test keys.
-    <p align="center"><a alt="omise-magento-keys-setup-01" href='https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png'><img title="omise-magento-install-manual-04" src='https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png' /></a></p>
+    ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
+
+2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save Config"** button.
+
+3. You can click Enable Test mode to tell the plugin to process all of transactions with the test keys.
+
+...
+
+Now if you go through the Magento checkout process, you will see Omise payment methods there.
+
+![setup-omises-public-secret-keys-02](https://cloud.githubusercontent.com/assets/2154669/25947545/1027fce6-367a-11e7-888f-72707cd116d0.png)
