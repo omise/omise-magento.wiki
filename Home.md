@@ -27,7 +27,7 @@ Which are, contents for Magento CE 1.x series and Magento CE 2.x series
 #### User Guide
 
 - [Installation Instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction)
-- [Setup Omise-Magento Plugin](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Plugin)
+- [Setup Omise-Magento Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension)
 - [Make a charge with Omise plugin (credit card method)]()
 - [Manual Capture]()
 - [3-D Secure feature]()
