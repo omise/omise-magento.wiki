@@ -1,12 +1,11 @@
-#### Omise Keys Setup
+In order to start accept payment with Omise payment gateway, you have to enable the module from Magento's configuration page, at the payment method section. And setup your Omise public and secret keys to your store.
 
-In order to make a charge with Omise, you have to link the store to your Omise account by using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
+This document will walk you through the steps in setting Omise-Magento and enable the module.
 
-1. At the admin top bar menu. Click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
-2. In this page you can set your `Omise Keys`. Anyway if you want to test Omise service integration, you can enable *test mode* by clicking `Enable test mode`. Your Magento will then process orders with your test keys.
-    <p align="center"><a alt="omise-magento-keys-setup-01" href='https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png'><img title="omise-magento-install-manual-04" src='https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png' /></a></p>
+- [Enabling Omise Module]()
+- [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction#magento-connect-store)
 
-#### Enabling Omise Module
+### Enabling Omise Module
 
 In order to enable **Omise Payment Gateway** in the checkout page, you have to enable the module from Magento's configuration page, at the payment method section.  
 
@@ -23,3 +22,11 @@ For example, when you can capture the charge only when you have the product in s
 The 2 available options for **Payment Action** are `Authorize only` or `Authorize and Capture`.
 
 And, other option is **New order status**, which can be set to `Pending` or `Processing` status. Your order status after checkout process will be set depends on the option here.
+
+### Setup Omise's public/ secret keys
+
+In order to make a charge with Omise, you have to link the store to your Omise account by using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
+
+1. At the admin top bar menu. Click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
+2. In this page you can set your `Omise Keys`. Anyway if you want to test Omise service integration, you can enable *test mode* by clicking `Enable test mode`. Your Magento will then process orders with your test keys.
+    <p align="center"><a alt="omise-magento-keys-setup-01" href='https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png'><img title="omise-magento-install-manual-04" src='https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png' /></a></p>
