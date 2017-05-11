@@ -1,4 +1,4 @@
-Enable and setup Omise Magento extension to start accepting payment with Omise payment gateway. This document will walk you through the steps in setting Omise-Magento and enable the module.
+Enable and setup Omise Magento extension to start accepting payment with Omise payment gateway. This document will walk you through the steps in setting Omise-Magento and enable the extension.
 
 - [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#enabling-omise-extension)
 - [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#setup-omises-public-secret-keys)
@@ -27,7 +27,7 @@ In order to make a charge with Omise, you have to link the store to your Omise a
 1. At the admin top bar menu. Click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
     ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
 
-2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save Config"** button.
+2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"** button.
 
 3. You can click Enable Test mode to tell the plugin to process all of transactions with the test keys.
 
@@ -36,3 +36,9 @@ In order to make a charge with Omise, you have to link the store to your Omise a
 Now if you go through the Magento checkout process, you will see Omise payment methods there.
 
 ![setup-omises-public-secret-keys-02](https://cloud.githubusercontent.com/assets/2154669/25947545/1027fce6-367a-11e7-888f-72707cd116d0.png)
+
+---
+
+### Next
+
+Learn how to [make a first charge on credit card]() via Omise payment gateway.
