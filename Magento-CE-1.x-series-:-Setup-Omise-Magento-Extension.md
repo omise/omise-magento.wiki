@@ -5,7 +5,7 @@ This document will walk you through the steps in setting Omise-Magento and enabl
 - [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#enabling-omise-extension)
 - [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#setup-omises-public-secret-keys)
 
-### Enabling Omise Module
+### Enabling Omise Extension
 
 1. At the admin top bar menu. Click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottommost of the page, you will see Omise Payment Gateway section there.
     ![enabling-omise-extension-01](https://cloud.githubusercontent.com/assets/2154669/25946731/a00f6c62-3676-11e7-8a88-9d5483c88c4a.png)
