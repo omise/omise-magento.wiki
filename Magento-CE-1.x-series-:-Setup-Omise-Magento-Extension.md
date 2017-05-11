@@ -7,6 +7,13 @@ This document will walk you through the steps in setting Omise-Magento and enabl
 
 ### Enabling Omise Module
 
+1. At the admin top bar menu. Click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottommost of the page, you will see Omise Payment Gateway section there.
+    ![screen_shot_2560-03-03_at_2 58 23_am](https://cloud.githubusercontent.com/assets/2154669/25946731/a00f6c62-3676-11e7-8a88-9d5483c88c4a.png)
+
+
+
+
+
 In order to enable **Omise Payment Gateway** in the checkout page, you have to enable the module from Magento's configuration page, at the payment method section.  
 
 1. At the admin top bar menu. Click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page.
