@@ -38,8 +38,15 @@ The steps below shows how to install Omise-Magento via Magento Connect Store.
     ![omise-magento-install-magento-connect-04](https://cloud.githubusercontent.com/assets/2154669/25944534/d9c69718-366d-11e7-9b94-bd7f5e8fadb6.png)
     ![omise-magento-install-magento-connect-05](https://cloud.githubusercontent.com/assets/2154669/25944677/62519538-366e-11e7-9e6d-e2ff735613eb.png)
 
+4. Insert an extension key that you've gotten from the step 3 into the "Install New Extensions" field at Magento Module Manager page, then click **"Install"** button.
 
-Link: https://www.magentocommerce.com/magento-connect/omise-1.html
+5. Magento will show an extension dependency after you click "Install" button, please review and then click **"Proceed"** button.
+    ![omise-magento-install-magento-connect-06](https://cloud.githubusercontent.com/assets/2154669/25945313/a5f72df0-3670-11e7-9c71-7991019a22f4.png)
+    ![omise-magento-install-magento-connect-07](https://cloud.githubusercontent.com/assets/2154669/25945491/487136fc-3671-11e7-9937-198801404f7c.png)
+
+6. Your installation is now completed. If you refresh the Magento Module Manager page, you will see the new Omise module item appears in the module list table. Also to check the installation result, open your **Magento admin page**. If everything goes well, you will see `Omise` menu on the top bar menu of your admin page.  
+    ![omise-magento-install-magento-connect-08](https://cloud.githubusercontent.com/assets/2154669/25945628/d0e25e62-3671-11e7-8166-389369b14d75.png)
+    ![omise-magento-install-magento-connect-09](https://cloud.githubusercontent.com/assets/2154669/23206424/303e5382-f920-11e6-89a0-b4265371a2c3.png)
 
 ---
 
