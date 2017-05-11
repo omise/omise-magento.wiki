@@ -11,7 +11,7 @@
 
 **User Guide**
 
-- [Installation instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction)
+- [Installation Instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction)
 - [Setup Omise-Magento plugin](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Plugin)
 - [Charge with credit card]()
 - [Manual capture]()
