@@ -6,7 +6,7 @@ Enable and setup Omise Magento extension to start accepting payment with Omise p
 ### Enabling Omise Extension
 
 1. At the admin top bar menu. Click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottommost of the page, you will see Omise Payment Gateway section there.
-    ![enabling-omise-extension-01](https://cloud.githubusercontent.com/assets/2154669/25946731/a00f6c62-3676-11e7-8a88-9d5483c88c4a.png)
+    ![enabling-omise-extension-01](https://cloud.githubusercontent.com/assets/2154669/25954416/6ff5ba58-3690-11e7-9869-3c41349d2a67.png)
 
 2. If you would like to process a payment with the credit card method, click the "Credit Card" box, or click "Internet Banking" box for [internet banking](https://www.omise.co/offsite-payment) method.
 
@@ -19,6 +19,7 @@ Option             | Description
 Payment Action     | Whether Authorize only or Authorize and Capture. To determine automatically capture when create a charge.
 3-D Secure support | Enable 3-D Secure (this config is not related to the Omise account, merchants still have to contact to Omise support to enable the 3-D Secure payment on their account).
 New order status   | Set a new order status whether Pending or Processing.
+Card type support  | Allows the credit card type to be able to proceed a payment at the checkout form.  _Note, this option is just to add a validation on a Magento checkout form, it does not related to card processing on Omise payment gateway._
 
 ### Setup Omise's public/ secret keys
 
