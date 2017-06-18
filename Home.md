@@ -1,8 +1,8 @@
 <p align="center"><a href='https://www.omise.co'><img src='https://cloud.githubusercontent.com/assets/2154669/25836703/1eda6cd8-34b3-11e7-8467-8bd5275f65ec.png' height='160'></a></p>
 
 > The document is in *draft* status.  
-> Please feel free to create an issue ticket on [GitHub](https://github.com/omise/omise-magento/issues).  
-> Or submit your question to support@omise.co if you need any help.
+>
+> Feel free to create an issue ticket on [GitHub](https://github.com/omise/omise-magento/issues) or submit your question to support@omise.co if you need any help.
 
 
 This document will walk you through the steps in integrating Omise plugin into your Magento store.
