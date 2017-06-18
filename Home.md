@@ -2,7 +2,7 @@
 
 > The document is in *draft* status.  
 > Please feel free to create an issue ticket on [GitHub](https://github.com/omise/omise-magento/issues).  
-> Or submit your question to support@omsie.co if you need any help.
+> Or submit your question to support@omise.co if you need any help.
 
 
 This document will walk you through the steps in integrating Omise plugin into your Magento store.
