@@ -1,18 +1,18 @@
-Enable and setup Omise Magento extension to start accepting payment with Omise payment gateway. This document will walk you through the steps in setting Omise-Magento and enable the extension.
+Setup and enable Omise Magento extension to start accepting payments through Omise payment gateway. This document will walk you through the steps in setting up Omise-Magento and how to enable the extension.
 
 - [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#enabling-omise-extension)
 - [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#setup-omises-public-secret-keys)
 
 ### Enabling Omise Extension
 
-1. At the admin top bar menu. Click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottommost of the page, you will see Omise Payment Gateway section there.
+1. At the admin top bar menu, click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottom of the page, you'll find Omise Payment Gateway.
     ![enabling-omise-extension-01](https://cloud.githubusercontent.com/assets/2154669/25954416/6ff5ba58-3690-11e7-9869-3c41349d2a67.png)
 
-2. If you would like to process a payment with the credit card method, click the "Credit Card" box, or click "Internet Banking" box for [internet banking](https://www.omise.co/offsite-payment) method.
+2. You have 2 options. To accept credit card payments, click on "Credit Card". To accept [Internet Banking](https://www.omise.co/offsite-payment) payments, click "Internet Banking".
 
-3. Set `Enabled` option to `yes`, then, click **"Save Config"** button at the top menu.
+3. Set `Enabled` to yes. Then **"Save Config"** at the top menu.
 
-For the rest configuration, the details are as below:
+Here's the details for configurations.
 
 Option             | Description
 ------------------ | -----------
@@ -23,14 +23,14 @@ Card type support  | Allows the credit card type to be able to proceed a payment
 
 ### Setup Omise's public/ secret keys
 
-In order to make a charge with Omise, you have to link the store to your Omise account by using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
+Before creating a charge with Omise, you will first have to link your store with your Omise account. This is done using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
 
-1. At the admin top bar menu. Click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
+1. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
     ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
 
-2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"** button.
+2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"**.
 
-3. You can click Enable Test mode to tell the plugin to process all of transactions with the test keys.
+3. Enabling Test Mode will mean that all transactions are processed using your test keys. All that happens are in the test environment, no actual transactions processed
 
 ...
 
