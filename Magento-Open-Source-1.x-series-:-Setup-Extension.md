@@ -3,7 +3,7 @@ Setup and enable Omise Magento extension to start accepting payments through Omi
 - [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Setup-Extension#setup-omises-public-secret-keys)
 - [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Setup-Extension#enabling-omise-extension)
 
-### Setup Omise's public/ secret keys
+## Setup Omise's public/ secret keys
 
 Before creating a charge with Omise, you will first have to link your store with your Omise account. This is done using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
 
