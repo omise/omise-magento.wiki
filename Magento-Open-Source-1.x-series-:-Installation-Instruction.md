@@ -26,4 +26,4 @@ The steps below shows how to install the extension manually.
 
 ### Next
 
-[Setup Omise Magento Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension) to enable Omise payment gateway in your Magento store.
+[Setup Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Setup-Extension)to enable Omise payment gateway in your Magento store.
