@@ -17,6 +17,10 @@ Before creating a charge with Omise, you will first have to link your store with
 4. Enabling Test Mode means that all transactions are processed using your test keys. All that happens are in the test environment, no actual transactions processed. Once done, **click "Save"**.
     ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
 
+> ⚠️ Note that `test key` and `live key` are different.  
+> Test key is for you to test an integration and to make sure that your business flow works correctly with Omise services.  
+> Once you ready, you will use `live key` instead.
+
 ## Enabling Omise Extension
 
 1. At the Magento admin top bar menu, click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottom of the page, you'll find Omise Payment Gateway.
@@ -34,10 +38,6 @@ Before creating a charge with Omise, you will first have to link your store with
 Now if you go through the Magento checkout process, you will see Omise payment methods there.
 
 ![setup-omises-public-secret-keys-02](https://cloud.githubusercontent.com/assets/2154669/25947545/1027fce6-367a-11e7-888f-72707cd116d0.png)
-
-> ⚠️ Note that `test key` and `live key` are different.  
-> Test key is for you to test an integration and to make sure that your business flow works correctly with Omise services.  
-> Once you ready, you will use `live key` instead.
 
 ---
 
