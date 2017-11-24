@@ -35,7 +35,6 @@ This document will walk you through the steps in order to integrating Omise plug
   - Authorize and capture a card
   - Manual capture a card
   - Config a card type support option
-
 - Credit Card 3-D Secure payment
 - Internet Banking payment
 
@@ -47,4 +46,6 @@ This document will walk you through the steps in order to integrating Omise plug
 
 
 ### Contribution
-- Pull Request template
+
+- Submit the issue
+- Submit the changes
