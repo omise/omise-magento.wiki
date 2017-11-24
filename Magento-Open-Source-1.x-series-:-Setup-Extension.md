@@ -7,12 +7,19 @@ Setup and enable Omise Magento extension to start accepting payments through Omi
 
 Before creating a charge with Omise, you will first have to link your store with your Omise account. This is done using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
 
-1. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
+1. Go to your `Omise Dashboard > Keys` page (https://dashboard.omise.co/test/keys). In this page, you will see that there are 2 keys, **public key** and **secret key** that you are going to need to copy and paste it into Omise-Magento extension.
+    > ⚠️ Note that `test key` and `live key` are different.  
+    > Test key is for you to test an integration and to make sure that your business flow works correctly with Omise services.  
+    > Once you ready, you will use `live key` instead.
+
+    ![keys](https://user-images.githubusercontent.com/2154669/33195194-31b6d764-d108-11e7-8adb-816b6cf50289.png)
+
+2. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
     ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
 
-2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"**.
+3. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"**.
 
-3. Enabling Test Mode will mean that all transactions are processed using your test keys. All that happens are in the test environment, no actual transactions processed
+4. Enabling Test Mode will mean that all transactions are processed using your test keys. All that happens are in the test environment, no actual transactions processed
 
 ### Enabling Omise Extension
 
