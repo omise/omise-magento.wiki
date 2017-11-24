@@ -28,8 +28,8 @@ This document will walk you through the steps in order to integrating Omise plug
 - [Setup extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension)
 
 ### Payment Methods
-- Alipay payment
 
+- Alipay payment
 - Credit Card
   - Authorize a card
   - Authorize and capture a card
@@ -37,11 +37,14 @@ This document will walk you through the steps in order to integrating Omise plug
   - Config a card type support option
 
 - Credit Card 3-D Secure payment
-
 - Internet Banking payment
 
 ### User Guide
-- Order and payment status
+
+- Order and payment statuses
+- Webhook
+- Support One Step Checkout
+
 
 ### Contribution
 - Pull Request template
