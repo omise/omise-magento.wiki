@@ -25,7 +25,7 @@ This document will walk you through the steps in order to integrating Omise plug
 ### Getting Started
 
 - [Installation instruction](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Installation-Instruction)
-- [Setup extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension)
+- [Setup Extension](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Setup-Extension)
 
 ### Payment Methods
 
