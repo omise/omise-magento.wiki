@@ -7,7 +7,7 @@
 
 This document will walk you through the steps in order to integrating Omise plugin into your Magento store.
 
-> ⚠️ Note: Content of Omise-Magento plugin will be separated into 2 versions according to the Magento versions we supported, which are, Magento Open Source _(formerly CE)_ 1.x series and Magento Open Source _(formerly CE)_ 2.x series
+> ⚠️ Note: Content of Omise-Magento plugin will be separated into 2 versions according to the Magento versions we supported, which are, [Magento Open Source _(formerly CE)_ 1.x series](https://github.com/omise/omise-magento/wiki#magento-open-source-1x-series) and [Magento Open Source _(formerly CE)_ 2.x series](https://github.com/omise/omise-magento/wiki#magento-open-source-2x-series)
 
 ## Magento Open Source 2.x series
 
