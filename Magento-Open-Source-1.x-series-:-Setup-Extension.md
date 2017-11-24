@@ -19,22 +19,16 @@ Before creating a charge with Omise, you will first have to link your store with
 
 ## Enabling Omise Extension
 
-1. At the admin top bar menu, click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottom of the page, you'll find Omise Payment Gateway.
-    ![enabling-omise-extension-01](https://cloud.githubusercontent.com/assets/2154669/25954416/6ff5ba58-3690-11e7-9869-3c41349d2a67.png)
+1. At the Magento admin top bar menu, click `Omise > Module Setting`. You will be redirected to the Magento's payment method configuration page. Scroll down to the bottom of the page, you'll find Omise Payment Gateway.
+    ![screen shot 2560-11-24 at 12 31 37 pm](https://user-images.githubusercontent.com/2154669/33196731-b7b2e3fc-d113-11e7-80ca-04b18b446df6.png)
 
-2. You have 2 options. To accept credit card payments, click on "Credit Card". To accept [Internet Banking](https://www.omise.co/offsite-payment) payments, click "Internet Banking".
+2. Here you will see 3 payment methods, Credit Card, Internet Banking, Alipay. Choose the payment method(s) you would like to proceed payment with.
 
-3. Set `Enabled` to yes. Then **"Save Config"** at the top menu.
+3. Set `Enabled` option to `yes`. Then **"Save Config"** at the top menu. 
 
-Here's the details for configurations.
-
-Option             | Description
------------------- | -----------
-Payment Action     | Whether Authorize only or Authorize and Capture. To determine automatically capture when create a charge.
-3-D Secure support | Enable 3-D Secure (this config is not related to the Omise account, merchants still have to contact to Omise support to enable the 3-D Secure payment on their account).
-New order status   | Set a new order status whether Pending or Processing.
-Card type support  | Allows the credit card type to be able to proceed a payment at the checkout form.  _Note, this option is just to add a validation on a Magento checkout form, it does not related to card processing on Omise payment gateway._
-
+> ⚠️ Note that Internet Banking and Alipay are only available for merchants with a Thai-registered Omise account. If you aren't sure if your account can proceed those payment methods, please feel free to submit your 
+>
+> Also please be noted that Internet Banking and Alipay are optional payment methods. Please make sure with our support team (support@omise.co) that your account can process payment with those methods before you enable it.
 ...
 
 Now if you go through the Magento checkout process, you will see Omise payment methods there.
