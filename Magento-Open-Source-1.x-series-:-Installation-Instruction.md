@@ -1,6 +1,6 @@
 Here is an approach in order to install **Omise-Magento** extension to your Magento store.
 
-- [Manually](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction#manually)
+- [Manually](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Installation-Instruction#manually)
 - ~Magento Connect Store~
 
 ### Manually
