@@ -11,28 +11,37 @@ This document will walk you through the steps in order to integrating Omise plug
 
 ## Magento Open Source 2.x series
 
-### User Guide
+### Getting Started
 
 - [Installation Instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-2.x-series-:-Installation-Instruction)
 - [Setup Omise-Magento Plugin]()
 
-#### Contribution
+### Contribution
 
 - [Pull Request template]()
 
 ## Magento Open Source 1.x series
 
+### Getting Started
+
+- [Installation instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction)
+- [Setup extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension)
+
+### Payment Methods
+- Alipay payment
+
+- Credit Card
+  - Authorize a card
+  - Authorize and capture a card
+  - Manual capture a card
+  - Config a card type support option
+
+- Credit Card 3-D Secure payment
+
+- Internet Banking payment
+
 ### User Guide
+- Order and payment status
 
-
-- [Installation Instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction)
-- [Setup Omise-Magento Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension)
-- [Make a charge with Omise plugin (credit card method)]()
-- [Manual Capture]()
-- [3-D Secure feature]()
-- [Config a store's currency for THB, JPY, IDR, SGD currencies]()
-- [Config a card type support option]()
-
-#### Contribution
-
-- [Pull Request template]()
+### Contribution
+- Pull Request template
