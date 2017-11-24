@@ -10,7 +10,7 @@ Before creating a charge with Omise, you will first have to link your store with
 1. Go to your [`Omise Dashboard > Keys`](https://dashboard.omise.co/test/keys) page. In this page, you will see that there are 2 keys, **public key** and **secret key** that you are going to need to copy and paste it into Omise-Magento extension.
     ![keys](https://user-images.githubusercontent.com/2154669/33195194-31b6d764-d108-11e7-8adb-816b6cf50289.png)
 
-2. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
+2. Back to Magento admin page. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
     ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
 
 3. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"**.
