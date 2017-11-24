@@ -7,7 +7,7 @@ Here is an approach to install **Omise-Magento** extension to your Magento store
 
 The steps below shows how to install the extension manually.
 
-1. Download and extract a zip file from [Omise-Magento](https://github.com/omise/omise-magento/archive/v1.13.zip) to your `local machine` (or directly to your server).
+1. Download and extract a zip file from [Omise-Magento](https://github.com/omise/omise-magento/archive/v1.13.zip) repository to your `local machine` (or directly to your server).
     ![screen shot 2017-05-11 at 16 44 19](https://cloud.githubusercontent.com/assets/2154669/25943162/2ed21e12-3669-11e7-9b3d-00570f04c306.png)
 
 2. Locate to `/src` directory and copy **all files** into your root directory of your **Magento Project**.
