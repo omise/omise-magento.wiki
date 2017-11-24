@@ -33,6 +33,7 @@ Before creating a charge with Omise, you will first have to link your store with
 > ⚠️ Note that **Internet Banking** and **Alipay** are only available for merchants with a Thai-registered Omise account. If you aren't sure if your account can proceed those payment methods, please feel free to submit your 
 >
 > Also please be noted that **Internet Banking** and **Alipay** are optional payment methods. Please make sure with our support team (support@omise.co) that your account can process payment with those methods before you enable it.
+
 ...
 
 Now if you go through the Magento checkout process, you will see Omise payment methods there.
