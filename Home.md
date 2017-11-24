@@ -9,9 +9,9 @@ This document will walk you through the steps in order to integrating Omise plug
 
 > ⚠️ Note: Content of Omise-Magento plugin will be separated into 2 versions according to the Magento versions we supported, which are, Magento Open Source _(formerly CE)_ 1.x series and Magento Open Source _(formerly CE)_ 2.x series
 
-### Magento Open Source 2.x series
+## Magento Open Source 2.x series
 
-#### User Guide
+### User Guide
 
 - [Installation Instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-2.x-series-:-Installation-Instruction)
 - [Setup Omise-Magento Plugin]()
@@ -20,11 +20,9 @@ This document will walk you through the steps in order to integrating Omise plug
 
 - [Pull Request template]()
 
----
+## Magento Open Source 1.x series
 
-### Magento Open Source 1.x series
-
-#### User Guide
+### User Guide
 
 
 - [Installation Instruction](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Installation-Instruction)
