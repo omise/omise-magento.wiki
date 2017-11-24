@@ -12,7 +12,9 @@ The steps below shows how to install the extension manually.
 
 2. Locate to `/src` directory and copy **all files** into your root directory of your **Magento Project**.
 
-3. Your installation is now completed. To check the installation result, open your **Magento admin page**. You will see `Omise` menu on the top bar menu of your admin page.  
+    ![copy-to-root-folder](https://user-images.githubusercontent.com/2154669/33193700-1cfe8764-d0fd-11e7-8fcb-bd281c8e0e66.png)
+
+3. That's it! Your installation is now completed. To check the installation result, open your **Magento admin page**. You will see `Omise` menu on the top bar menu of your admin page.  
     ![omise-magento-install-manual-02](https://cloud.githubusercontent.com/assets/2154669/23206424/303e5382-f920-11e6-89a0-b4265371a2c3.png)
 
 4. If the Omise menu does not appear, try clearing Magento store caches. Go to `System > Cache Management`. Then, `Flush Magento Cache`.
