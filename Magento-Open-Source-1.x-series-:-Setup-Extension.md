@@ -1,7 +1,18 @@
 Setup and enable Omise Magento extension to start accepting payments through Omise payment gateway. This document will walk you through the steps in setting up Omise-Magento and how to enable the extension.
 
-- [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#enabling-omise-extension)
 - [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#setup-omises-public-secret-keys)
+- [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#enabling-omise-extension)
+
+### Setup Omise's public/ secret keys
+
+Before creating a charge with Omise, you will first have to link your store with your Omise account. This is done using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
+
+1. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
+    ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
+
+2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"**.
+
+3. Enabling Test Mode will mean that all transactions are processed using your test keys. All that happens are in the test environment, no actual transactions processed
 
 ### Enabling Omise Extension
 
@@ -20,17 +31,6 @@ Payment Action     | Whether Authorize only or Authorize and Capture. To determi
 3-D Secure support | Enable 3-D Secure (this config is not related to the Omise account, merchants still have to contact to Omise support to enable the 3-D Secure payment on their account).
 New order status   | Set a new order status whether Pending or Processing.
 Card type support  | Allows the credit card type to be able to proceed a payment at the checkout form.  _Note, this option is just to add a validation on a Magento checkout form, it does not related to card processing on Omise payment gateway._
-
-### Setup Omise's public/ secret keys
-
-Before creating a charge with Omise, you will first have to link your store with your Omise account. This is done using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
-
-1. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
-    ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
-
-2. Fill the form with your Omise's public/ secret keys. Once done, **click "Save"**.
-
-3. Enabling Test Mode will mean that all transactions are processed using your test keys. All that happens are in the test environment, no actual transactions processed
 
 ...
 
