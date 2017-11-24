@@ -1,7 +1,7 @@
 Setup and enable Omise Magento extension to start accepting payments through Omise payment gateway. This document will walk you through the steps in setting up Omise-Magento and how to enable the extension.
 
-- [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#setup-omises-public-secret-keys)
-- [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-CE-1.x-series-:-Setup-Omise-Magento-Extension#enabling-omise-extension)
+- [Setup Omise's public/ secret keys](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Setup-Extension#setup-omises-public-secret-keys)
+- [Enabling Omise Extension](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Setup-Extension#enabling-omise-extension)
 
 ### Setup Omise's public/ secret keys
 
