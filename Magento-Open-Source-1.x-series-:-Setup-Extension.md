@@ -8,10 +8,6 @@ Setup and enable Omise Magento extension to start accepting payments through Omi
 Before creating a charge with Omise, you will first have to link your store with your Omise account. This is done using your [credentials](https://www.omise.co/api-authentication) (public and secret keys):
 
 1. Go to your [`Omise Dashboard > Keys`](https://dashboard.omise.co/test/keys) page. In this page, you will see that there are 2 keys, **public key** and **secret key** that you are going to need to copy and paste it into Omise-Magento extension.
-    > ⚠️ Note that `test key` and `live key` are different.  
-    > Test key is for you to test an integration and to make sure that your business flow works correctly with Omise services.  
-    > Once you ready, you will use `live key` instead.
-
     ![keys](https://user-images.githubusercontent.com/2154669/33195194-31b6d764-d108-11e7-8adb-816b6cf50289.png)
 
 2. At the admin top bar menu, click `Omise > Keys Setting`. You will be redirected to the Omise module setting page.
@@ -44,6 +40,10 @@ Card type support  | Allows the credit card type to be able to proceed a payment
 Now if you go through the Magento checkout process, you will see Omise payment methods there.
 
 ![setup-omises-public-secret-keys-02](https://cloud.githubusercontent.com/assets/2154669/25947545/1027fce6-367a-11e7-888f-72707cd116d0.png)
+
+> ⚠️ Note that `test key` and `live key` are different.  
+> Test key is for you to test an integration and to make sure that your business flow works correctly with Omise services.  
+> Once you ready, you will use `live key` instead.
 
 ---
 
