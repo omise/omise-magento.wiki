@@ -18,8 +18,7 @@ Before creating a charge with Omise, you will first have to link your store with
     ![setup-omises-public-secret-keys-01](https://cloud.githubusercontent.com/assets/2154669/23207427/d9a3da98-f923-11e6-9e4a-3b588be9b0d8.png)
 
 > ⚠️ Note that `test key` and `live key` are different.  
-> Test key is for you to test an integration and to make sure that your business flow works correctly with Omise services.  
-> Once you ready, you will use `live key` instead.
+> Test key is for you to test an integration and to make sure that your business flow works correctly with Omise services. Once you ready, you will turn that `test mode` option off and use `live key` instead.
 
 ## Enabling Omise Extension
 
