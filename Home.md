@@ -41,7 +41,7 @@ This document will walk you through the steps in order to integrating Omise plug
 ### User Guide
 
 - Order and payment statuses
-- Webhook
+- Webhook feature
 - Support One Step Checkout
 
 
