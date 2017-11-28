@@ -24,7 +24,7 @@ This document will walk you through the steps in order to integrating Omise plug
 
 ### Getting Started
 
-- [Installation instruction](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Installation-Instruction)
+- [Installation Instruction](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Installation-Instruction)
 - [Setup Extension](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Setup-Extension)
 
 ### Payment Methods
@@ -42,8 +42,7 @@ This document will walk you through the steps in order to integrating Omise plug
 
 - Order and payment statuses
 - Webhook feature
-- Support One Step Checkout
-
+- [Support One Step Checkout](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Support-One-Step-Checkout)
 
 ### Contribution
 
