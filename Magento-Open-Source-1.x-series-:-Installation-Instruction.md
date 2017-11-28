@@ -1,4 +1,4 @@
-> The document has been written based on Omise-Magento **v1.13** tested on Magento **v1.9.3.6** (latest version at the time).
+> ❕ The document has been written based on Omise-Magento **v1.13** tested on Magento **v1.9.3.6** (latest version at the time).
 
 Here is an approach to install **Omise-Magento** extension to your Magento store.
 
