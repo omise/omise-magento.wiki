@@ -1,3 +1,5 @@
+> The document has been written based on Omise-Magento **v1.13** tested on Magento **v1.9.3.6** (latest version at the time).
+
 If you have a plan to use any kind of **One Step Checkout** extensions for your Magento store. You are going to need to enable `One Step Checkout Support` option, otherwise the Credit Card payment method will not work properly.
 
 **The steps are as follows:**
