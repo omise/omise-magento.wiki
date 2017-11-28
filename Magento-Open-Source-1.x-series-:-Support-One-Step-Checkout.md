@@ -8,3 +8,7 @@ The steps are as follows:
 
 
 ![opc-step-1](https://user-images.githubusercontent.com/2154669/33301657-81c9af1e-d429-11e7-8cda-2377dd06c5e6.png)
+
+..
+
+Now you should be able to process Omise Credit Card payment method properly with your One Step Checkout extension.
