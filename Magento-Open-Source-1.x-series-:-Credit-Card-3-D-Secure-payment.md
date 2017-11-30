@@ -1,5 +1,3 @@
-Magento Open Source 1.x series : Credit Card 3-D Secure payment
-
 > ❕ The document has been written based on Omise-Magento **v1.13** tested on Magento **v1.9.3.6** (latest version at the time).
 
 In order to process a payment with [3-D Secure](https://www.omise.co/fraud-protection#3-d-secure). You have to prepare 2 things:
