@@ -1,7 +1,7 @@
 > ❕ The document has been written based on Omise-Magento **v1.13** tested on Magento **v1.9.3.6** (latest version at the time).
 
 In order to process a payment with [3-D Secure](https://www.omise.co/fraud-protection#3-d-secure). You have to prepare 2 things:
-- [Enable `3-D Secure payment in Your Omise account.]`(https://www.omise.co/does-omise-support-3dsecure)
+- [Enable `3-D Secure payment` in Your Omise account.](https://www.omise.co/does-omise-support-3dsecure)
 - Enable `3-D Secure support` option at the Magento's payment setting page using the following steps.
 
 > **Important!** Please consider the use case table below carefully to fully understand all of possibilities that may happen while you setting up the 3-D Secure payment.
