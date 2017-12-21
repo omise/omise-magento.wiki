@@ -33,7 +33,7 @@ This document will walk you through the steps in order to integrating Omise plug
 - Credit Card
   - Authorize a card
   - Authorize and capture a card
-  - Manual capture a card
+  - [Manual Capture](https://github.com/omise/omise-magento/wiki/Magento-Open-Source-1.x-series-:-Manual-Capture)
   - Config a card type support option
 - Credit Card 3-D Secure payment
 - Internet Banking payment
