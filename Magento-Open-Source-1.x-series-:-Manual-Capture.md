@@ -21,15 +21,16 @@ This document will guide you how to do manual capture an authorized charge (whic
 
   ![006](https://user-images.githubusercontent.com/2154669/34245985-375bc802-e65f-11e7-854f-a88e27d555e7.png)
 
-4. At the left sidebar, click **"Invoices"** menu. You will see a new invoice record there with **"Paid"** status. And an **Invoice** button is gone.
+4. If you check at the **"Invoices"** tab. There will be a new invoice with **"Paid"** status show at the invoice list table.
 
-{F20034, size=full}
+  ![screen_shot_2560-03-03_at_5 49 03_pm](https://user-images.githubusercontent.com/2154669/34246032-77882542-e65f-11e7-87bc-6c8910420402.png)
 
 5. Let's take a look at Omise charge detail page. You will see that the captured status turned to **green** circle with **"manual"** label. Follows by a new request log made to **"/charges/chrg_id/capture"** api.
 
-{F20038, size=full}
+  ![005](https://user-images.githubusercontent.com/2154669/34246103-ba1a11b8-e65f-11e7-9b53-06bde9a63294.png)
 
 ---
 
-Next, let's talk about [[ Technical / Integration /  Magento / Magento 1 : 3-D Secure feature | "3-D Secure feature" ]].
-In order to prepare for the next article, you have to have a **"3-D Secure enabled Omise account"** or please make sure that your current Omise account was already enabled 3-D Secure feature (contact Support team).
+## Have question?
+
+Feel free to visit our forum and leave your question there: https://forum.omise.co.
