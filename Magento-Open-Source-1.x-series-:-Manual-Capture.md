@@ -31,6 +31,6 @@ This document will guide you how to do manual capture an authorized charge (whic
 
 ---
 
-## Have question?
+#### Have question?
 
 Feel free to visit our forum and leave your question there: https://forum.omise.co.
